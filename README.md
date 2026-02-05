@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## “Olá, sou aluno de TI na Escola Luiz Rosa, cursando Orientação a Objetos e Sistemas Operacionais”
 <!--
 **gabrielcl23/gabrielcl23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
